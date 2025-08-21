@@ -1,0 +1,1 @@
+python main.py --csv customers.csv --template template.txt --country-code 91 --profile-dir .\wa-profile --delay 12
